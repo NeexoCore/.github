@@ -1,20 +1,45 @@
 <a href="https://www.neexo.dk/en">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./logo-light.svg">
-    <img alt="neexo" src="./logo-light.svg" width="200">
-  </picture>
+  <img src="images/banner.png" width="100%" alt="neexo — Digital engineering for industry. Machine software, production simulation, virtual commissioning and practical AI.">
 </a>
 
-Digital engineering for industry. We develop machine software, simulate production lines and use AI in engineering and service.
+We develop machine software, simulate production lines and use AI in engineering and service. We can solve a specific problem, join your team or take responsibility for the software from the first concept through commissioning and future upgrades.
 
-- [Machine software](https://www.neexo.dk/en/engineering) – PLC, motion and HMI for B&R, Beckhoff and Siemens
-- [Simulation](https://www.neexo.dk/en/simulation) – throughput, cycle times and bottlenecks
-- [Virtual commissioning](https://www.neexo.dk/en/virtual-commissioning) – test PLC code against a digital model
-- [Practical AI](https://www.neexo.dk/en/ai) – code review, tests and alarm tracing
+Our office is in Vejle, with engineers on Funen and in Jutland. We work with machine builders and other industrial companies across PLC and motion, HMI, simulation, data and documentation — and you work directly with the people writing the code.
 
-We solve a specific problem, join your team or own the software from concept to commissioning.
+## Services
 
-Four automation engineers based in Vejle, working across Jutland and Funen — Michael Kjærhus, Frank Kjærhus, Nicolaj Hougaard Andersen and Kristian Thing Vangsgaard. You work directly with the people writing the code.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.neexo.dk/en/engineering">Machine software</a></h3>
+      PLC, motion and HMI for B&amp;R, Beckhoff and Siemens. We troubleshoot individual axes, develop PLC and HMI software and design software architectures for new machine ranges.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.neexo.dk/en/simulation">Simulation &amp; throughput</a></h3>
+      Throughput, cycle times, buffers and bottlenecks in digital models of new and existing production systems — even without a 3D model.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.neexo.dk/en/virtual-commissioning">Virtual commissioning</a></h3>
+      Run your PLC code against a digital model to test sequences, fault scenarios and user experience while the physical machine is still being built.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://www.neexo.dk/en/ai">Practical AI</a></h3>
+      AI agents, assistants and integrations in your existing project to review code, run tests and trace the cause of an alarm.
+    </td>
+  </tr>
+</table>
 
-[neexo.dk](https://www.neexo.dk/en) · [Cases](https://www.neexo.dk/en/cases) · [Contact](https://www.neexo.dk/en/contact)
+## Who you'll work with
+
+- [Michael Kjærhus](https://www.linkedin.com/in/mkjaerhus/)
+- [Frank Kjærhus](https://www.linkedin.com/in/frank-kj%C3%A6rhus-40a40157/)
+- [Nicolaj Hougaard Andersen](https://www.linkedin.com/in/nicolaj-h-andersen/)
+- [Kristian Thing Vangsgaard](https://www.linkedin.com/in/kristianthingvangsgaard/)
+
+## Talk to us
+
+[neexo.dk](https://www.neexo.dk/en) · [Cases](https://www.neexo.dk/en/cases) · [hello@neexo.dk](mailto:hello@neexo.dk) · [LinkedIn](https://www.linkedin.com/company/neexo-denmark/)
+
+neexo ApS · Andkærvej 19, 7100 Vejle, Denmark · CVR 46273125
