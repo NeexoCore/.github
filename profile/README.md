@@ -15,4 +15,6 @@ Digital engineering for industry. We develop machine software, simulate producti
 
 We solve a specific problem, join your team or own the software from concept to commissioning.
 
+Four automation engineers based in Vejle, working across Jutland and Funen — Michael Kjærhus, Frank Kjærhus, Nicolaj Hougaard Andersen and Kristian Thing Vangsgaard. You work directly with the people writing the code.
+
 [neexo.dk](https://www.neexo.dk/en) · [Cases](https://www.neexo.dk/en/cases) · [Contact](https://www.neexo.dk/en/contact)
