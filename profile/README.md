@@ -10,6 +10,14 @@ We develop machine software, simulate production lines and apply practical AI in
 
 Our office is in Vejle, with engineers on Funen and in Jutland. You work directly with the people writing the code.
 
+## Open engineering resources
+
+- [**B&R Engineering Field Guide**](https://github.com/NeexoCore/br-engineering-guide) covers Git, AS4 to AS6 migration, build versioning, software architecture and AI workflows with MCP.
+- [**B&R Git Template**](https://github.com/NeexoCore/br-git-template) provides `.gitignore` and `.gitattributes` for Automation Studio 4 and 6.
+- [**TwinCAT Git Template**](https://github.com/NeexoCore/twincat-git-template) includes Git settings for TwinCAT 3.1 builds 4024 and 4026 and a guide to setting up TcProjectCompare.
+
+[Our B&R Automation Studio work](https://www.neexo.dk/en/br-automation-studio) · [Our Beckhoff TwinCAT work](https://www.neexo.dk/en/beckhoff-twincat)
+
 ## Services
 
 - [**Machine software**](https://www.neexo.dk/en/engineering): PLC, motion and HMI for B&R, Beckhoff and Siemens.
